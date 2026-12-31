@@ -44,3 +44,4 @@ Using another agent? See [all supported agents](https://github.com/zzet/gortex/b
 - **Report a bug or request a feature:** [open an issue](https://github.com/zzet/gortex/issues)
 - **Ask a question:** [join Discord](https://discord.gg/39MFHu3J5d)
 - **Report a vulnerability:** follow the [security policy](https://github.com/zzet/gortex/blob/main/SECURITY.md)
+- [Sponsor Gortex on GitHub](https://github.com/sponsors/zzet?metadata_campaign=gortexhq_profile) to help the team run benchmarks, test patches across platforms and ship releases.
